@@ -1,0 +1,38 @@
+{
+  "os":  "Windows-10-10.0.26200-SP0",
+  "python":  "CPython 3.9.21",
+  "startedAt":  "2026-03-07T15:31:52.130926Z",
+  "program":  "d:\\学习相关\\exam_project\\bert4_moivecommand_predict\\train.ipynb",
+  "codePath":  "train.ipynb",
+  "email":  "2495425857@qq.com",
+  "root":  "d:\\学习相关\\exam_project\\bert4_moivecommand_predict",
+  "host":  "LAPTOP-6NM0LNVB",
+  "executable":  "c:\\Users\\lenovo\\.conda\\envs\\pytorch\\python.exe",
+  "codePathLocal":  "train.ipynb",
+  "cpu_count":  8,
+  "cpu_count_logical":  16,
+  "gpu":  "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+  "gpu_count":  1,
+  "disk":  {
+    "/":  {
+      "total":  "296021389312",
+      "used":  "174441107456"
+    }
+  },
+  "memory":  {
+    "total":  "17007173632"
+  },
+  "cpu":  {
+    "count":  8,
+    "countLogical":  16
+  },
+  "gpu_nvidia":  [
+    {
+      "name":  "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+      "memoryTotal":  "4294967296",
+      "cudaCores":  2560,
+      "architecture":  "Ampere"
+    }
+  ],
+  "cudaVersion":  "12.3"
+}
